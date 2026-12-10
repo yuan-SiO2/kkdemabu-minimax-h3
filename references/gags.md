@@ -57,44 +57,44 @@
 
 ## D 时间与镜头（G4）
 
-| 编号 | 机关 | 写法 |
+| 编号 | 机关 | 写法（中／英） |
 |---|---|---|
-| G4-01 | 定格 | 峰值定格三帧、只有一粒尘在动 |
-| G4-02 | 抖动 | 六帧硬抖、脚不离地 |
-| G4-03 | 慢半拍 | 先僵 0.3–0.5 秒只让眼珠动，再整体炸开 |
-| G4-04 | 抽帧 | 一拍二、动作一节节顿下来 |
-| G4-05 | smear 拖影 | 身体拉成扇形拖影、速度只剩一条线 |
-| G4-06 | 镜头被弹 | 撞击把镜头掀开半米再晃回 → `The camera shakes strongly` |
-| G4-07 | 广角怼脸 | 24mm 距鼻尖 20cm、鼻子占半屏 |
-| G4-08 | 急推变焦 | 一句话砸下来瞬间推到脸上 → `The camera zooms in` 加 `fast speed` |
-| G4-09 | 甩镜 | 一甩到底换到反应者脸上 → `The camera pans right` 加 `large amplitude, fast speed` |
-| G4-10 | 拉成孤岛 | 人在画面里缩成一点、四周全空 → `The camera pulls out with large amplitude at slow speed` |
+| G4-01 | 定格 | 峰值定格三帧、只有一粒尘在动／`the peak freezes for three frames, only a speck of dust still moving` |
+| G4-02 | 抖动 | 六帧硬抖、脚不离地／`six frames of hard judder, feet never leaving the ground` |
+| G4-03 | 慢半拍 | 先僵 0.3–0.5 秒只让眼珠动，再整体炸开／`stiff for 0.3–0.5 seconds with only the eyes moving, then the whole body erupts` |
+| G4-04 | 抽帧 | 一拍二、动作一节节顿下来／`animated on twos, the motion stepping down in stutters` |
+| G4-05 | smear 拖影 | 身体拉成扇形拖影、速度只剩一条线／`the body smears into a fan of afterimages, speed reduced to a single line` |
+| G4-06 | 镜头被弹 | 撞击把镜头掀开半米再晃回 → `The camera shakes strongly`／`the impact kicks the camera back half a metre and it swings back` → `The camera shakes strongly` |
+| G4-07 | 广角怼脸 | 24mm 距鼻尖 20cm、鼻子占半屏／`24mm lens, 20cm from the nose tip, the nose filling half the frame` |
+| G4-08 | 急推变焦 | 一句话砸下来瞬间推到脸上 → `The camera zooms in` 加 `fast speed`／`the line lands and the lens snaps onto the face` → `The camera zooms in` with `fast speed` |
+| G4-09 | 甩镜 | 一甩到底换到反应者脸上 → `The camera pans right` 加 `large amplitude, fast speed`／`one whip all the way to the reactor's face` → `The camera pans right` with `large amplitude, fast speed` |
+| G4-10 | 拉成孤岛 | 人在画面里缩成一点、四周全空 → `The camera pulls out with large amplitude at slow speed`／`the figure shrinks to a dot with nothing around` → `The camera pulls out with large amplitude at slow speed` |
 
 ## E 道具拟人（G5）
 
-| 编号 | 机关 | 写法 |
+| 编号 | 机关 | 写法（中／英） |
 |---|---|---|
-| G5-01 | 道具发抖 | 幡杆自己抖、抖完啪地软下去 |
-| G5-02 | 算盘珠自跑 | 珠子跑出框、排一列滚走 |
-| G5-03 | 纸页被卷 | 账本纸页被气浪卷成螺旋飞出画外 |
-| G5-04 | 钱串自抖 | 铜钱自己抖、一枚枚掉地 |
-| G5-05 | 倒地拍地 | 幡倒地弹起半寸、再拍一下地面 |
-| G5-06 | 帽子悬空 | 人被撞飞、帽子留在原位悬一会儿 |
-| G5-07 | 屏幕自己笑 | 手机/面板的 UI 弯成一个笑脸再弹回 |
-| G5-08 | 幡自卷成筒 | 布幡自己卷成筒、再「啵」地展开 |
+| G5-01 | 道具发抖 | 幡杆自己抖、抖完啪地软下去／`the banner pole trembles on its own, then goes limp with a snap` |
+| G5-02 | 算盘珠自跑 | 珠子跑出框、排一列滚走／`abacus beads jump the frame and roll away in single file` |
+| G5-03 | 纸页被卷 | 账本纸页被气浪卷成螺旋飞出画外／`pages of the ledger spiral out of frame on the blast` |
+| G5-04 | 钱串自抖 | 铜钱自己抖、一枚枚掉地／`the string of coins shudders, dropping one coin at a time` |
+| G5-05 | 倒地拍地 | 幡倒地弹起半寸、再拍一下地面／`the banner hits the ground, bounces half an inch, then slaps down once more` |
+| G5-06 | 帽子悬空 | 人被撞飞、帽子留在原位悬一会儿／`he is launched away, his hat left hanging in place for a beat` |
+| G5-07 | 屏幕自己笑 | 手机/面板的 UI 弯成一个笑脸再弹回／`the UI on the phone or panel bends into a smile and snaps back` |
+| G5-08 | 幡自卷成筒 | 布幡自己卷成筒、再「啵」地展开／`the cloth banner rolls itself into a tube, then unfurls with a pop` |
 
 ## F 环境联动（G6）
 
 环境跟着人一起夸张，用来把个人反应放大成场面。
 
-| 编号 | 机关 | 写法 |
+| 编号 | 机关 | 写法（中／英） |
 |---|---|---|
-| G6-01 | 招牌齐抖 | 头顶招牌、灯笼、幌子跟着一起晃三下 |
-| G6-02 | 人群整齐后退 | 围观人群同时后仰半步、再一起点头 |
-| G6-03 | 雨滴停半空 | 雨在半空停一拍、跟着台词一起落下 |
-| G6-04 | 背景变白 | 一句话后背景抽成纯白、只剩人 |
-| G6-05 | 狗跟着叫一声 | 远处一条狗替观众叫一声 |
-| G6-06 | 光跟着变 | 台词落地时全场灯灭一拍、再亮回来 |
+| G6-01 | 招牌齐抖 | 头顶招牌、灯笼、幌子跟着一起晃三下／`the signboards, lanterns and shop banners overhead all sway three times together` |
+| G6-02 | 人群整齐后退 | 围观人群同时后仰半步、再一起点头／`the whole crowd leans back half a step in unison, then nods together` |
+| G6-03 | 雨滴停半空 | 雨在半空停一拍、跟着台词一起落下／`the rain halts mid-air for a beat, then falls with the line` |
+| G6-04 | 背景变白 | 一句话后背景抽成纯白、只剩人／`after one line the background drains to pure white, leaving only the figure` |
+| G6-05 | 狗跟着叫一声 | 远处一条狗替观众叫一声／`a dog barks once in the distance, on the audience's behalf` |
+| G6-06 | 光跟着变 | 台词落地时全场灯灭一拍、再亮回来／`the line lands and every light dies for a beat, then comes back` |
 
 ## 拟音（写进 `环境音`）
 

@@ -1,13 +1,13 @@
 # 写作样例（抄结构，不抄文本）
 
-**怎么用**：起句前对一眼段序与句序；文本按你当前的道具、场景重写；台词只从 `剧本.md` 取，不从范本借。
+**怎么用**：起句前对一眼段序与句序；文本按你当前的道具、场景重写；台词只从 `剧本.md` 取，不从范本借。**英文版**：段序、连接词、运镜句与两个声音字段原样不动，只把正文按句译成英文，不另起结构、不增句。
 
 ## 一、市井喜剧 8 秒（C 档，4 段）
 
 ```text
-中景过肩框住半透明的业绩面板，白泽蹲在幡杆后、位于画面左三分之二，正面朝镜头，幡上「九块九一卦」的墨字贴着他左肩，面板的冷光压在半张脸上；他抬手把最上面一行划开，「今日业绩 0/30」跳出来。
+中景侧面双人框住半透明的业绩面板，白泽蹲在幡杆后、人左屏右各占一半、正面朝镜头，幡上「九块九一卦」的墨字贴着他左肩，面板的冷光压在半张脸上；他抬手把最上面一行划开，「今日业绩 0/30」跳出来。
 
-continuing the motion, 他盯着那个 0 咽了一下，指腹在铜钱边上蹭了两下，抬眼扫街上的人流，低声说：<d>[Chinese]九块九一卦，不准不要钱。</d>说完把幡往外挪了半寸。
+continuing the motion, 他盯着那个 0 咽了一下，指腹在铜钱边上蹭了两下，抬眼扫街上的人流，白泽压低声音说：<d>[Chinese]九块九一卦，不准不要钱。</d>说完把幡往外挪了半寸。
 
 the camera cuts to 十米外的队伍，三十人深的队尾贴着卷闸门，三个人手机同时亮着同一张通知，The camera trucks right with small amplitude at slow speed, ending on the numbered tag in the hand of the last one.
 
@@ -34,6 +34,6 @@ flowing into the finale, 整条街的灯在这一刻同时亮了一层，铜钱�
 环境音：Street bed of shuffling feet and a wok hiss layered under a soft crowd murmur, a single bowl rolling on stone near the end, held under the music.
 BGM：Solo dizi holding one note over sparse drum hits, the drum dropping out completely on the last beat.
 
-**抄这七件**：① 压尺（幡杆齐眉、桶沿齐膝）先立量关系；② 缝隙光四件套——檐口的缝、水汽浮尘的介质、与镜头成夹角、亮部过曝一档；③ 灯火三层（近处纸纹暖橙／中景方正暖块／远处暖雾）；④ 人数写数（三十人深）；⑤ 同一镜两次读数（灯全亮一层 vs 只有他不动）；⑥ 全场用运镜不用切镜——同空间同主体只推不切；⑦ 收束落静态并回读开头那把尺。
+**抄这七件**：① 压尺（幡杆齐眉、桶沿齐膝）先立量关系；② 缝隙光四要件——檐口的缝、水汽浮尘的介质、与镜头成夹角、亮部过曝一档；③ 灯火三层（近处纸纹暖橙／中景方正暖块／远处暖雾）；④ 人数写数（三十人深）；⑤ 同一镜两次读数（灯全亮一层 vs 只有他不动）；⑥ 全场用运镜不用切镜——同空间同主体只推不切；⑦ 收束落静态并回读开头那把尺。
 
-**镜子对照**：范式细节见 `references/aesthetics.md` §1–§5；机关编号见 `references/gags.md`；段首三档与五要素见 `references/writing.md` §2 与 §10.1。
+**镜子对照**：范式细节见 `references/aesthetics.md` §1–§5；机关编号见 `references/gags.md`；段首三档与五要素见 `references/writing.md` §2 与 §10.1；景别、运镜与视角见 `references/camera.md`。
