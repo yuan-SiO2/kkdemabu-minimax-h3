@@ -1,0 +1,4 @@
+interface:
+  display_name: "MiniMax H3 剧本转分镜（三阶段）"
+  short_description: "时间码脚本、分镜档案、逐镜 H3 视频提示词（文戏、武戏、场面、MV）"
+  default_prompt: "Use $kkdemabu-minimax-h3：先读 history/learnings.md 与 SKILL.md §0，判阶段不出声，把 §0.1 四问用 AskUserQuestion 一次问完；没拿到答复不建目录、不写文件。之后按 §0.5 只读 stages/ 里对应那一册，按 §0.6 三拍执行（有并行工具就分片并行），每拍落盘跑 tools/h3check.py 报的行号改到全绿，产出时只补问缺项。交付回目录树＋集数＋总镜数。"
